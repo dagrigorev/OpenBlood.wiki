@@ -6,23 +6,41 @@
 Every download needs the data files from **your own copy** of Blood (1997): OpenBlood ships
 no game content. See [Installation](Installation) for which files to copy.
 
-## Latest: [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1)
+## Latest: [v0.1.0.2](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.2)
 
 Published 2026-10-20.
 
 | Download | Size |
 | --- | --- |
-| [openblood-v0.1.0.1-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) | 11.4 MB |
-| [openblood-v0.1.0.1-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) | 822 KB |
-| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/SHA256SUMS.txt) | 1 KB |
+| [openblood-v0.1.0.2-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-linux-x64.tar.gz) | 1.8 MB |
+| [openblood-v0.1.0.2-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-windows-x64.zip) | 822 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/SHA256SUMS.txt) | 1 KB |
 
 ## All releases
 
 | Version | Date | Downloads |
 | --- | --- | --- |
+| [v0.1.0.2](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.2) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-windows-x64.zip) |
 | [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) |
 
 ## Release notes
+
+### v0.1.0.2 (2026-10-20)
+
+OpenBlood v0.1.0.2, built from c2fb9a2.
+
+**You need the data files from your own copy of Blood (1997).** OpenBlood ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenBlood/wiki/Installation).
+
+**Changes since v0.1.0.1**
+
+- ci: strip the Linux release binary (c2fb9a2)
+- ci: bump actions/download-artifact from 4 to 8 (dc0fa91)
+- ci: bump actions/checkout from 5 to 7 (7abccc0)
+- ci: bump actions/deploy-pages from 4 to 5 (50c222b)
+- ci: bump actions/upload-artifact from 4 to 7 (d0b90f1)
+- ci: bump actions/upload-pages-artifact from 3 to 5 (b196aaf)
+
 
 ### v0.1.0.1 (2026-10-20)
 
