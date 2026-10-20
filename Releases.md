@@ -6,4 +6,46 @@
 Every download needs the data files from **your own copy** of Blood (1997): OpenBlood ships
 no game content. See [Installation](Installation) for which files to copy.
 
-No releases have been published yet.
+## Latest: [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1)
+
+Published 2026-10-20.
+
+| Download | Size |
+| --- | --- |
+| [openblood-v0.1.0.1-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) | 11.4 MB |
+| [openblood-v0.1.0.1-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) | 822 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/SHA256SUMS.txt) | 1 KB |
+
+## All releases
+
+| Version | Date | Downloads |
+| --- | --- | --- |
+| [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) |
+
+## Release notes
+
+### v0.1.0.1 (2026-10-20)
+
+OpenBlood v0.1.0.1, built from 23b45d4.
+
+**You need the data files from your own copy of Blood (1997).** OpenBlood ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenBlood/wiki/Installation).
+
+**Changes**
+
+- ci: approval-gated releases, rustdoc on Pages, wiki generated from wiki/ (23b45d4)
+- feat(tools): OB_NOMSG for clean shotg screenshots; add level screenshots (d9a3393)
+- style: apply rustfmt; fix scale test overflow and rustdoc link (f3e4ecb)
+- feat: Smacker cutscenes and view height matched to the original (a2adbe0)
+- perf: fix level-start stalls, speed up renderer, add frame-rate cap (0110ae2)
+- Fixed fps dropping on level start (d5c842b)
+- Updated README (0fd36b5)
+- feat(video): resolution selector, upscale filters and supersampling AA (07000d4)
+- feat: smooth frame interpolation, grounded enemies, idle wandering, menu value glyphs (0dd5365)
+- Render fixes (ab942f3)
+- Gameplay fixture. Graphics polishing (dc3f074)
+- Fix ignore screenshots (be5efdd)
+- Added some screenshots (42a3c36)
+- Initial commit (b022957)
+
+
