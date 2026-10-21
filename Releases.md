@@ -6,24 +6,46 @@
 Every download needs the data files from **your own copy** of Blood (1997): OpenBlood ships
 no game content. See [Installation](Installation) for which files to copy.
 
-## Latest: [v0.1.0.2](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.2)
+## Latest: [v0.1.0.4](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.4)
 
-Published 2026-10-20.
+Published 2026-10-21.
 
 | Download | Size |
 | --- | --- |
-| [openblood-v0.1.0.2-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-linux-x64.tar.gz) | 1.8 MB |
-| [openblood-v0.1.0.2-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-windows-x64.zip) | 822 KB |
-| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/SHA256SUMS.txt) | 1 KB |
+| [openblood-v0.1.0.4-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-linux-x64.tar.gz) | 1.8 MB |
+| [openblood-v0.1.0.4-macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-macos-universal.tar.gz) | 2 MB |
+| [openblood-v0.1.0.4-windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-arm64.zip) | 792 KB |
+| [openblood-v0.1.0.4-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-x64.zip) | 843 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/SHA256SUMS.txt) | 1 KB |
 
 ## All releases
 
 | Version | Date | Downloads |
 | --- | --- | --- |
+| [v0.1.0.4](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.4) | 2026-10-21 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-x64.zip) |
 | [v0.1.0.2](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.2) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-windows-x64.zip) |
 | [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) |
 
 ## Release notes
+
+### v0.1.0.4 (2026-10-21)
+
+OpenBlood v0.1.0.4, built from 1526aeb.
+
+**You need the data files from your own copy of Blood (1997).** OpenBlood ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenBlood/wiki/Installation).
+
+**Changes since v0.1.0.2**
+
+- fix(triggers): busy and wait times are twentieths of a second (069c51d)
+- docs(wiki): measured zombie timing and remaining ambush differences (d21419d)
+- fix(ai): axe-zombie approach and swing timing measured against the original (5a452a8)
+- fix(game): difficulty damage scale measured on all five skills (7772f53)
+- ci: Windows ARM64 and macOS universal release builds (a670205)
+- feat(audio): MIDI music fallback with a clean-room FM synthesizer (97a0064)
+- ci: enforce clippy warnings as errors (812ef9c)
+- fix: clear all clippy warnings (161b2a9)
+
 
 ### v0.1.0.2 (2026-10-20)
 
