@@ -6,27 +6,42 @@
 Every download needs the data files from **your own copy** of Blood (1997): OpenBlood ships
 no game content. See [Installation](Installation) for which files to copy.
 
-## Latest: [v0.1.0.4](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.4)
+## Latest: [v0.1.0.5](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.5)
 
 Published 2026-10-21.
 
 | Download | Size |
 | --- | --- |
-| [openblood-v0.1.0.4-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-linux-x64.tar.gz) | 1.8 MB |
-| [openblood-v0.1.0.4-macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-macos-universal.tar.gz) | 2 MB |
-| [openblood-v0.1.0.4-windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-arm64.zip) | 792 KB |
-| [openblood-v0.1.0.4-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-x64.zip) | 843 KB |
-| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/SHA256SUMS.txt) | 1 KB |
+| [openblood-v0.1.0.5-linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-linux-x64.tar.gz) | 1.8 MB |
+| [openblood-v0.1.0.5-macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-macos-universal.tar.gz) | 2 MB |
+| [openblood-v0.1.0.5-windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-windows-arm64.zip) | 794 KB |
+| [openblood-v0.1.0.5-windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-windows-x64.zip) | 845 KB |
+| [SHA256SUMS.txt](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/SHA256SUMS.txt) | 1 KB |
 
 ## All releases
 
 | Version | Date | Downloads |
 | --- | --- | --- |
+| [v0.1.0.5](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.5) | 2026-10-21 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.5/openblood-v0.1.0.5-windows-x64.zip) |
 | [v0.1.0.4](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.4) | 2026-10-21 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-linux-x64.tar.gz) · [macos-universal.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-macos-universal.tar.gz) · [windows-arm64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-arm64.zip) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.4/openblood-v0.1.0.4-windows-x64.zip) |
 | [v0.1.0.2](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.2) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.2/openblood-v0.1.0.2-windows-x64.zip) |
 | [v0.1.0.1](https://github.com/dagrigorev/OpenBlood/releases/tag/v0.1.0.1) | 2026-10-20 | [linux-x64.tar.gz](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-linux-x64.tar.gz) · [windows-x64.zip](https://github.com/dagrigorev/OpenBlood/releases/download/v0.1.0.1/openblood-v0.1.0.1-windows-x64.zip) |
 
 ## Release notes
+
+### v0.1.0.5 (2026-10-21)
+
+OpenBlood v0.1.0.5, built from a6d6e8c.
+
+**You need the data files from your own copy of Blood (1997).** OpenBlood ships no game content.
+See the [installation guide](https://github.com/dagrigorev/OpenBlood/wiki/Installation).
+
+**Changes since v0.1.0.4**
+
+- fix(game): breakable wall cracks, exploding barrels and exploders; key icons fit the HUD (34e7c65)
+- docs: shading, sprite lighting, voxel scale and open integrity findings (f2e9683)
+- fix(render): colors, voxels and sprite placement fitted to the original (f1c59f9)
+
 
 ### v0.1.0.4 (2026-10-21)
 
